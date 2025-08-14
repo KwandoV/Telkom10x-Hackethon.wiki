@@ -2,7 +2,7 @@
 # 📚 Hackathon Project Wiki — Yes guys, its chat... sorry ( we shall edit as we see fit mos whatever we keep agreeing on from but not limited to the group)
 
 ## 🎯 Mission
-To develop solutions that enhance customer experience for digital education platforms — making learning predictable, accessible, and interactive.
+To develop solutions that enhance customer experience for digital education platforms. Making learning predictable, accessible and interactive.
 
 ---
 
@@ -27,7 +27,7 @@ Our application helps users:
 - Visual progress tracking with gamification elements.
 
 ### **Business Presentation**
-- Targets busy professionals, visually impaired learners, and multi-taskers.
+- Targets busy professionals, visually impaired learners and multi-taskers.
 - Potential in $400B+ global online education market.
 - Revenue via premium subscriptions, course provider partnerships.
 
@@ -86,10 +86,10 @@ Our application helps users:
 
 ## 🎤 Pitch Hooks
 **Variation 2:**  
-> "E-learning completion rates are only 20%. We help busy learners stay consistent, hands-free, and supported by an AI tutor that’s there whenever they need it — in their own language."
+> "E-learning completion rates are only 20%. We help busy learners stay consistent, hands-free and supported by an AI tutor that’s there whenever they need it — in their own language."
 
 **Variation 1:**  
-> "We make online learning predictable, accessible, and convenient — helping users finish courses without falling off track."
+> "We make online learning predictable, accessible and convenient — helping users finish courses without falling off track."
 
 ---
 
